@@ -113,7 +113,7 @@ void launch_l2_squared_distances(
     );
 
     vsearch::cuda::l2_squared_distance_kernel
-        << <grid_size, block_size >> > (//Kernel启动语法 两个参数分别意味着启动多少个Thread Block和每个Thread Block有多少个线程
+        <<<grid_size, block_size >>> (//Kernel启动语法 两个参数分别意味着启动多少个Thread Block和每个Thread Block有多少个线程
             device_vectors,
             device_query,
             device_distances,
