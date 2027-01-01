@@ -1,0 +1,44 @@
+﻿# Visual Studio
+.vs/
+*.suo
+*.user
+*.VC.db
+*.VC.VC.opendb
+
+# CMake build directories
+/build/
+/out/
+/cmake-build-*/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CMakeUserPresets.json
+
+# Compiled binaries and intermediate files
+*.exe
+*.dll
+*.lib
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.pch
+
+# CUDA generated files
+*.cubin
+*.fatbin
+*.ptx
+
+# Datasets
+/datasets/
+/data/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
